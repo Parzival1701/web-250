@@ -1,2 +1,4 @@
 private/db_credentials.php
 .DS_Store
+.env
+/vendor/
