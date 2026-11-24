@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/../private/initialize.php';
-
+require_member();
 $error_message = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {

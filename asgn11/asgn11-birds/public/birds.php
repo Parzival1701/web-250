@@ -19,6 +19,7 @@ $birds = Bird::find_all();
 
   <p><a href="index.php">Back to index</a></p>
   <p><a href="bird_new.php">Create Bird</a></p>
+  <?php require __DIR__ . '/nav.php'; ?>
   <!-- asgn09 TODO: Add the Create Bird link here, above the table. -->
 
   <?php if ($birds === []): ?>

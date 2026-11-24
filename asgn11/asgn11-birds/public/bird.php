@@ -34,6 +34,7 @@ if ($id === null || $id === false) {
 </head>
 <body>
     <p><a href="birds.php">Back to bird directory</a></p>
+    <?php require __DIR__ . '/nav.php'; ?>
 
     <?php if ($bird === null): ?>
         <h1>Bird Details</h1>
