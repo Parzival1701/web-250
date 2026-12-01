@@ -45,25 +45,28 @@ The real session stores the member ID. The current first name and role are read 
 
 **Student:** [Andrew Jones]  
 **Project description:** [This project displays the creation and use of admin, user, and member roles on a website. a user may view data, but not mutilate it. A member is allowed to mutilate the bird data, but not any member data. An admin user can create update and delete both users and birds. Admin pages are blocked by the require_admin functions, and the members pages are protected with the is_member function.]  
-**GitHub asgn12 URL:** []  
-**Webhost public URL:** [link]  
+**Setup**  - open project root in terminal 
+           - Run `composer install`
+           - Create and update .env file with database information. 
+
+**GitHub asgn12 URL:** [https://github.com/Parzival1701/web-250/tree/main/asgn12]  
+**Webhost public URL:** [https://andrewjonesdev.com/web250/asgn12/public/index.php]  
 **Branch:** `dev-admin-roles`, merged into `main` after testing
 
 ### Test results
 
-Replace the blank cells with Pass/Needs work and a short note. Record the actual result, not the expected result.
 
 | Check | Local result | Webhost result |
 |---|---|---|
-| Visitor can read birds and is denied Bird writes/admin pages | | |
-| Member can manage birds and is denied admin pages, including POST | | |
-| Admin can manage birds and members | | |
-| Personalized menu and nested admin links | | |
-| Create validates roles, uniqueness, and password | | |
-| Update saves fields, preserves password, and blocks self-demotion | | |
-| Delete confirms, uses POST, and blocks self-deletion | | |
-| Invalid IDs / missing rows produce appropriate responses | | |
-| Invalid CSRF token makes no database change | | |
+| Visitor can read birds and is denied Bird writes/admin pages |pass |pass |
+| Member can manage birds and is denied admin pages, including POST |pass |pass|
+| Admin can manage birds and members |pass | pass|
+| Personalized menu and nested admin links |pass |pass |
+| Create validates roles, uniqueness, and password |pass |pass |
+| Update saves fields, preserves password, and blocks self-demotion |pass |pass |
+| Delete confirms, uses POST, and blocks self-deletion |pass |pass |
+| Invalid IDs / missing rows produce appropriate responses |pass |pass |
+| Invalid CSRF token makes no database change |pass |pass |
 | Private files denied on the host | Local-only server may ignore `.htaccess` | |
 
 **Known remaining issues:** [none, or describe accurately]
@@ -72,7 +75,7 @@ Replace the blank cells with Pass/Needs work and a short note. Record the actual
 
 1. Why do we need `require_admin()` when the Admin link is already hidden?
 
-   [Your explanation]
+   Because hiding the link only controls what the user can see, and not what they can access. 
 
 2. What does `from_row()` return, and how does the member list use it?
 
@@ -86,4 +89,4 @@ Replace the blank cells with Pass/Needs work and a short note. Record the actual
 
   It displays the information you want to delete and then if post you can delete that information. It adds a level of security to deleting posts on accident. If get, display the information, and if post, delete it. 
 
-Submit the two required links in Moodle. The two sandboxes are optional, ungraded, local practice and are not submitted.
+
