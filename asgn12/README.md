@@ -76,7 +76,7 @@ Replace the blank cells with Pass/Needs work and a short note. Record the actual
 
 2. What does `from_row()` return, and how does the member list use it?
 
-   [Your explanation]
+  It returns an object hydrated with data from the table. 
 
 3. Why does updating a member preserve their password?
 

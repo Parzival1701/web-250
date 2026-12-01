@@ -59,9 +59,8 @@ function is_member(): bool
 // BEGIN T01
 function is_admin(): bool
 {
-    // TODO T01: identify an administrator using current_member().
-    // Until you finish this step, every admin page correctly refuses access.
-    return false;
+$member = current_member();
+return $member !== null && $member->role === 'admin';
 }
 // END T01
 
