@@ -80,7 +80,7 @@ Replace the blank cells with Pass/Needs work and a short note. Record the actual
 
 3. Why does updating a member preserve their password?
 
-   [Your explanation]
+   The password is not called from the database to be reset. It is not included in the update statement. 
 
 4. Why does Delete use a confirmation GET followed by a checked POST?
 
