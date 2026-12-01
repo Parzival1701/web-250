@@ -13,7 +13,7 @@ This application allows visitors to view WNC Birds records. Registered members c
 2. Set up `private/db_credentials.php` using the example file.
 3. Start MAMP and visit:
 
-   `http://localhost:8888/web-250/asgn11-birds/public/birds.php`
+   `http://localhost:8888/web-250/asgn11-birds/public/index.php`
 
 ## Links
 
