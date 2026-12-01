@@ -43,9 +43,9 @@ The real session stores the member ID. The current first name and role are read 
 
 ## My completion notes — fill in before submission
 
-**Student:** [your name]  
-**Project description:** [brief description]  
-**GitHub asgn12 URL:** [link]  
+**Student:** [Andrew Jones]  
+**Project description:** [This project displays the creation and use of admin, user, and member roles on a website. a user may view data, but not mutilate it. A member is allowed to mutilate the bird data, but not any member data. An admin user can create update and delete both users and birds. Admin pages are blocked by the require_admin functions, and the members pages are protected with the is_member function.]  
+**GitHub asgn12 URL:** []  
 **Webhost public URL:** [link]  
 **Branch:** `dev-admin-roles`, merged into `main` after testing
 
