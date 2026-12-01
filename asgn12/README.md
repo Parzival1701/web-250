@@ -76,7 +76,7 @@ Replace the blank cells with Pass/Needs work and a short note. Record the actual
 
 2. What does `from_row()` return, and how does the member list use it?
 
-  It returns an object hydrated with data from the table. 
+  It returns an object hydrated with data from the table. The members list uses the members array which is an array of member objects. The list goes through each object and pulls data from it to display. 
 
 3. Why does updating a member preserve their password?
 
