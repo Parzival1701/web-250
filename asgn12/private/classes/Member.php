@@ -188,7 +188,7 @@ ID.');
 own admin role.');
     }
     // Note: no password_hash in UPDATE. Password reset is outside asgn12 .
-      $sql = 'UPDATE members
+    $sql = 'UPDATE members
 SET first_name=:first_name, last_name=:last_name,
 email=:email,
 username=:username, role=:role WHERE id=:id';
@@ -204,11 +204,21 @@ username=:username, role=:role WHERE id=:id';
   }
   // END T06
 
-  // BEGIN T07
   public function delete_by_admin(int $acting_admin_id): bool
   {
-    // TODO T07: preserve the self-delete check, then run a prepared DELETE.
-    return false;
+    if ($this->id === null) {
+      throw new LogicException('Cannot delete a Member without an
+ID.');
+    }
+    if ($this->id === $acting_admin_id) {
+      throw new DomainException('An administrator cannot delete their
+own account.');
+    }
+    $statement = self::$database->prepare('DELETE FROM members WHERE id
+= :id');
+    $statement->bindValue(':id', $this->id, PDO::PARAM_INT);
+    $statement->execute();
+    return $statement->rowCount() === 1;
   }
   // END T07
 }

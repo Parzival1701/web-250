@@ -84,6 +84,6 @@ Replace the blank cells with Pass/Needs work and a short note. Record the actual
 
 4. Why does Delete use a confirmation GET followed by a checked POST?
 
-   [Your explanation]
+  It displays the information you want to delete and then if post you can delete that information. It adds a level of security to deleting posts on accident. If get, display the information, and if post, delete it. 
 
 Submit the two required links in Moodle. The two sandboxes are optional, ungraded, local practice and are not submitted.
