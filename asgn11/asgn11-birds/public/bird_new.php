@@ -31,6 +31,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $error_message = 'The bird could not be created.';
   // On success, redirect to birds.php and exit.
   // Otherwise, set a short error message.
+  require_member();
 }
 ?>
 <!doctype html>
@@ -45,6 +46,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <h1>Create Bird</h1>
 
   <p><a href="birds.php">Back to bird directory</a></p>
+  <?php require __DIR__ . '/nav.php'; ?>
 
   <?php if ($error_message !== ''): ?>
     <p><?= h($error_message) ?></p>

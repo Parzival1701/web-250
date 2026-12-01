@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/../private/initialize.php';
-
+require_member();
 $error_message = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -54,11 +54,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $bird !== null) {
 
 <head>
   <meta charset="utf-8">
-  <title>Update Salamander</title>
+  <title>Update Bird</title>
 </head>
 
 <body>
   <h1>Update bird</h1>
+  <?php require __DIR__ . '/nav.php'; ?>
 
   <?php if ($error_message !== ''): ?>
     <p><?= h($error_message) ?></p>
