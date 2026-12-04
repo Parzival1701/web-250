@@ -22,10 +22,15 @@ One GET to iNaturalist for a scientific name on a detail page, small result limi
 ## Student README questions (answer before submitting)
 
 1. Why use scientific names and `http_build_query()` instead of concatenating raw input?
+-`http_build_query()` creates a valid string with no spaces. It adds special characters to create a working url made of the array of parameters. The scientific names are used to keep the results specific. 
 2. What does `json_decode($body, true)` do, and why is `results` a nested array?
+-`json_decode($body, true)` takes the JSON string and makes it into usable data in php. I have no idea why results is a nested array. The code is too advanced for me. results is a nested array because each observation wil contain its own in formation. 
 3. Why check the photo license rather than the observation license?
+the photo license is more specific than checking the observation license. the photo is a part of the observation. 
 4. Why use a separate API service and a cache? What is the difference between `api` and `cache` on screen?
+cache is previously retrieved information and using it saves the server from repeated requests of the same data. api is the initial request for the data from the site. The api is used to get data when it is not on the database already. I guess? im not really sure. this assignment was not clear. 
 5. What happens when the external service fails? How did you test that without breaking login or CRUD?
+if it fails then there are messages that display in its place. it still requests the remaining information from the database. 
 
 ## Test notes
 
