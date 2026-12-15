@@ -153,13 +153,14 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PDO Generator Starter</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <title>PDO Generator</title>
 </head>
 
 <body>
   <main>
-    <p>WEB 250 · SANDBOX 1 STARTER</p>
-    <h1>Build your PDO sidekick</h1>
+    <p>WEB 250</p>
+    <h1>PDO generator</h1>
     <p>Give the repetitive typing to your toolbox. Enter a table and its fields, then generate a PHP/PDO snippet.</p>
     <p>This tool displays code as text. It does not connect to MySQL or change any records. Generated snippets need your existing <code>$pdo</code> connection and matching table fields before use.</p>
     <p><strong>Starter status:</strong> Generate INSERT or SELECT by ID snippets using your validated table and field names.</p>
